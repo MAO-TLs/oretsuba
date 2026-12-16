@@ -19,7 +19,7 @@ test('release metadata links to the existing installation section', () => {
   const home = read("app/page.tsx");
   assert.ok(home.includes('href="#install">Installation instructions</a>'));
   assert.ok(home.includes('id="install"'));
-  assert.ok(home.includes('Release v1.3.5'));
+  assert.ok(home.includes('Choose a patch') && home.includes('Release notes') && home.includes('releases/tag/v1.3.5'));
 });
 
 test('reader version is bound to the published script data, not a stale literal', () => {

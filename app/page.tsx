@@ -47,26 +47,18 @@ export default function Home() {
               <br />
               NAI
             </h1>
-            <p className="dek">
-              Navel’s magnum opus <em>Oretachi ni Tsubasa wa Nai</em> is now
-              available for the first time in English. A complete translation
-              from the Japanese, with attention to accuracy, character voice,
-              and natural literary English. Now including <em>Prelude</em> and <em>AfterStory</em>.
-            </p>
+            <p className="dek">Read Navel’s <em>Oretachi ni Tsubasa wa Nai</em> in English for the first time, with separate patches for the main game, <em>Prelude</em>, and <em>AfterStory</em>.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="https://github.com/MAO-TLs/oretsuba/releases/tag/v1.3.5">
-                Download patches
+                Choose a patch
                 <span aria-hidden="true">↓</span>
               </a>
               <a className="button button-secondary" href="./script/">
-                Script
+                Read script
                 <span aria-hidden="true">→</span>
               </a>
             </div>
-            <p className="compatibility">
-              <a href="https://github.com/MAO-TLs/oretsuba/releases/tag/v1.3.5">Release v1.3.5</a>
-              {" "}· Japanese retail games required · <a href="#install">Installation instructions</a>
-            </p>
+            <p className="compatibility">Japanese retail games required · Windows + Wine · <a href="#install">Installation instructions</a> · <a href="https://github.com/MAO-TLs/oretsuba/releases/tag/v1.3.5">Release notes</a></p>
           </div>
 
           <div aria-hidden="true" />
@@ -76,15 +68,15 @@ export default function Home() {
       <section className="release-strip" aria-label="Release information">
         <div className="shell release-grid">
           <div>
-            <span className="release-label">Version</span>
+            <span className="release-label">Patch version</span>
             <strong>v1.3.5</strong>
           </div>
           <div>
-            <span className="release-label">Script coverage</span>
+            <span className="release-label">Coverage</span>
             <strong>Main game + <em>Prelude</em> + <em>AfterStory</em></strong>
           </div>
           <div>
-            <span className="release-label">Lines</span>
+            <span className="release-label">Reader passages</span>
             <strong>{index.totalLines.toLocaleString()}</strong>
           </div>
           <div>
@@ -186,6 +178,7 @@ export default function Home() {
             <dd>gambs</dd>
           </div>
         </dl>
+        <p className="report-link">Found a problem? <a href="mailto:mao-tls@proton.me">Email MAO</a> with the patch version and operating system and a screenshot or passage link.</p>
       </section>
 
       <SiteFooter />
