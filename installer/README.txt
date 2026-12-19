@@ -46,7 +46,7 @@ claim of a full-game playthrough or native Windows validation.
 CREDITS
 Project Lead: MAO
 Translator: GPT-6 Astra
-Special Thanks: gambs
+Special Thanks: The People
 Font: MAO Gothic Q5I, a BIZ UDGothic derivative with half-width curly quotes and a baseline ellipsis, distributed under the SIL Open Font License; see OFL.txt.
 https://github.com/googlefonts/morisawa-biz-ud-gothic
 

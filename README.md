@@ -13,5 +13,5 @@ The public reader contains 84,760 Japanese/English entries in 614 scripts: 57,79
 `npm ci` then `npm test`. The existing MAO release design and reader are retained.
 The checked-in script snapshot is the text used for this release. No external/private manuscript is needed to build the site.
 
-Project Lead: MAO · Translator: GPT-6 Astra · Special Thanks: gambs.
+Project Lead: MAO · Translator: GPT-6 Astra · Special Thanks: The People.
 Unofficial, noncommercial fan translation. Original works and trademarks belong to their owners.
