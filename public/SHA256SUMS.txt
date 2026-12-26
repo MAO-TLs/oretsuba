@@ -1,3 +1,3 @@
-282042f9e07f67c3b701a724e82e047de97d187afead2be708bdde1e8c084578  OreTsuba-English-v1.2.15.zip
+7209f541566a9c56b5ca65b60ffe5ffba31f79ab75a49781ae5eee830feabd3f  OreTsuba-English-v1.2.16.zip
 3d18a43ff87f59f93707c9398a7562de343a48833348f01e7ce280e8f1508ea6  OreTsuba-Prelude-English-v1.0.4.zip
-14c2a44395b114384298903bdbdc4348aed79eea4e3476865286b4796d465135  OreTsuba-AfterStory-English-v1.0.4.zip
+d02a710163843bf137234572c33dd6926df358dae8e5ff9609445aeebebeb322  OreTsuba-AfterStory-English-v1.0.5.zip

@@ -49,7 +49,7 @@ export default function Home() {
             </h1>
             <p className="dek">Read Navel’s <em>Oretachi ni Tsubasa wa Nai</em> in English for the first time, with separate patches for the main game, <em>Prelude</em>, and <em>AfterStory</em>.</p>
             <div className="hero-actions">
-              <a className="button button-primary" href="https://github.com/MAO-TLs/oretsuba/releases/tag/v1.3.5">
+              <a className="button button-primary" href="https://github.com/MAO-TLs/oretsuba/releases/tag/v1.3.6">
                 Choose a patch
                 <span aria-hidden="true">↓</span>
               </a>
@@ -58,7 +58,7 @@ export default function Home() {
                 <span aria-hidden="true">→</span>
               </a>
             </div>
-            <p className="compatibility">Japanese retail games required · Windows + Wine · <a href="#install">Installation instructions</a> · <a href="https://github.com/MAO-TLs/oretsuba/releases/tag/v1.3.5">Release notes</a></p>
+            <p className="compatibility">Japanese retail games required · Windows + Wine · <a href="#install">Installation instructions</a> · <a href="https://github.com/MAO-TLs/oretsuba/releases/tag/v1.3.6">Release notes</a></p>
           </div>
 
           <div aria-hidden="true" />
@@ -69,7 +69,7 @@ export default function Home() {
         <div className="shell release-grid">
           <div>
             <span className="release-label">Patch version</span>
-            <strong>v1.3.5</strong>
+            <strong>v1.3.6</strong>
           </div>
           <div>
             <span className="release-label">Coverage</span>

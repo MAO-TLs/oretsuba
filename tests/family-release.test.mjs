@@ -9,7 +9,7 @@ const sha = value => createHash('sha256').update(value).digest('hex');
 test('family sections preserve every main-game entry and have independent identities', () => {
   const corpus = json('public/script-data/concordance.json');
   const main = corpus.routes.filter(r => !['prelude','afterstory'].includes(r.id));
-  assert.equal(sha(JSON.stringify(main.map(r=>({...r,scripts:r.scripts.map(s=>({...s,lines:s.lines.map(l=>[l[0],l[1],l[2],l[4],...l.slice(6)])}))})))), '32002fa910fda50ad7cbb5952de371949cbe5a720a11e4b9d07fad391629e5f8');
+  assert.equal(sha(JSON.stringify(main.map(r=>({...r,scripts:r.scripts.map(s=>({...s,lines:s.lines.map(l=>[l[0],l[1],l[2],l[4],...l.slice(6)])}))})))), '6ee0dd0ebaabbfb654da286b981c7968b19d8aa33441a01900e57213dc0ab6db');
   for (const [id, records, scripts] of [['prelude',8936,54],['afterstory',18027,171]]) {
     const route = corpus.routes.find(r=>r.id===id);
     assert.equal(route.lineCount, records);
@@ -27,13 +27,13 @@ test('family sections preserve every main-game entry and have independent identi
 test('each family installer matches its release, font, payload and download checksum', () => {
   const release = json('public/release.json');
   const checksums = read('public/SHA256SUMS.txt').toString();
-  assert.equal(release.main_game_version, '1.2.15');
+  assert.equal(release.main_game_version, '1.2.16');
   assert.deepEqual(release.editions.map(e=>e.id), ['prelude','afterstory']);
   for (const edition of release.editions) {
     const prefix = 'installer/'+edition.id+'/';
     const patch = json(prefix+'patch.json');
     assert.equal(patch.version, edition.version);
-    assert.equal(patch.version, '1.0.4');
+    assert.equal(patch.version, edition.id === 'prelude' ? '1.0.4' : '1.0.5');
     assert.equal(sha(read(prefix+'patch.dat')),patch.payload_sha256);
     assert.equal(sha(read(prefix+'mao-font.ttf')),release.font_sha256);
     assert.equal(patch.font_family,'MAO Gothic Q5I');
@@ -45,6 +45,6 @@ test('each family installer matches its release, font, payload and download chec
       assert.doesNotMatch(read(prefix+file).toString(), /1\.0\.0-rc1|v1\.2\.14 installed/);
     }
     assert.ok(checksums.includes(edition.zip_sha256+'  '+edition.file+'\n'));
-    assert.ok(edition.url.endsWith('/v1.3.5/'+edition.file));
+    assert.ok(edition.url.endsWith('/v1.3.6/'+edition.file));
   }
 });

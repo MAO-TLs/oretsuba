@@ -1,4 +1,4 @@
-ORETACHI NI TSUBASA WA NAI AFTERSTORY — MAO English v1.0.4
+ORETACHI NI TSUBASA WA NAI AFTERSTORY — MAO English v1.0.5
 
 Requires the supported Japanese retail AfterStory installation. This release
 checks exact source hashes, includes no game, and backs up the two
